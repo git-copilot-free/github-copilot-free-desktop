@@ -1,0 +1,9 @@
+{
+  "name": "github-copilot-free-kit",
+  "version": "1.4.0",
+  "type": "module",
+  "description": "TypeScript quota tracker and IDE profile helper for GitHub Copilot Free",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}
